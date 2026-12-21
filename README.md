@@ -1,4 +1,4 @@
-# Base Wars Redone v1.0
+# Cyber Stadium Series: Base Wars Redone v1.0
 
 <p align="center"><img src="screenshots/v1.0/gameplay.gif" width="512"></p>
 
@@ -12,19 +12,23 @@ Download the zip from [Releases](../../releases): both BPS patches and README.tx
 
 ## Both editions
 - Team Edit shows full position names (PITCH, CATCH, FIRST ... CENTER, RIGHT)
-- Team select shows the team name as you move over a logo
+- Team select shows the city and a new robot team name as you move over a logo (San Francisco Tectonics, New York Gigawatts, Toronto Cryocores, Texas Flatliners, Minnesota Steelmanes, Detroit Assemblers, California Solar Cells, San Diego Coils, Boston Mainframes, Houston Thrusters, St. Louis Arcwelders, Chicago Girders)
+- Pennant setup shows the city and robot team name as you move over a logo; the pennant menu and the Change screen show each robot team name under its city
 - Wider highlight bar on the Team Edit menu
 - Outfield camera leads the ball so fly balls stay on screen
 - CPU vs CPU pennant games finish at once with a simulated result; hold Select at the first pitch to watch instead
 - Simulated games write the full line score, wins, money, home runs, ERA and records
 - A pitch that hits the batter can no longer destroy the robot (Redone: it still hurts, down to 1 HP)
+- Pennant money: every team starts with 30000 (was 10000); a loss pays 10000 (was 5000), a win still pays 20000
+- Cheaper top parts: Hyper Unit 10000, Hyper Engine 12000, Shoulder 3000/6000/12000
 
 ## Redone
 - Base battles kept, with the original distance-to-base health drain
 - No more charge stun-lock: a robot hit by a charge cannot be charged again for 40 frames
 - Body charge damage retuned: Cyborg 22, Tank 18, Mcycle 12, Flybot 14 (was 20, 30, 8, 15); no body wins every fight any more
-- Iron Glove hits harder (15 to 24) and costs 3000 (was 5000): the budget melee pick
-- Weapon prices: Laser Gun 68000 to 15000; Muramasa 35000 to 28000; Laser Sword 60000 to 45000
+- Pennant teams start armed: all nine starters on every team carry a Hand Gun, so base battles are weapon fights from the first game
+- Fire Gun hits harder (20 to 32); Iron Glove hits harder (15 to 24)
+- Weapon prices follow strength: Iron Glove 3000, Hand Gun 5000, Fire Gun 8000, Battle Gimmick 9000, Laser Gun 10000, Muramasa 20000, Laser Sword 22000
 
 ## Baseball Only
 - No base battles: the fielder with the ball tags an off-base runner out
@@ -32,6 +36,12 @@ Download the zip from [Releases](../../releases): both BPS patches and README.tx
 - Parts shop sells CATCH, SHOOT, UNIT and SHOULDER only
 - CPU teams buy SHOOT and UNIT parts instead of weapons and engines
 - BATTLE RANKING is now TAGOUT RANKING
+
+## Team select: original vs Redone
+The original shows nothing while you move over the logos. Redone shows the city and its robot team name, here and on the pennant setup screen.
+<p align="center"><img src="screenshots/v1.0/team_select_original_vs_redone.gif" width="512"></p>
+<p align="center"><img src="screenshots/v1.0/09_team_select_original.png" width="384"> <img src="screenshots/v1.0/10_team_select_redone.png" width="384"></p>
+<p align="center">Original (left) and Redone (right)</p>
 
 ## Screenshots
 <p>
@@ -45,8 +55,8 @@ Apply ONE patch to `Cyber Stadium Series - Base Wars (USA).nes` (No-Intro, iNES 
 
 | Patch | Patched CRC32 | Patched SHA-1 |
 |---|---|---|
-| Base Wars Redone v1.0.bps | `277393C5` | `5f5e2c9fcbd9da2c9e7f051744393614cf6b1ad6` |
-| Base Wars Baseball Only v1.0.bps | `2CDDE444` | `8f5f908832edd34986936269c38d3b9af89874bb` |
+| Base Wars Redone v1.0.bps | `00BB4DFB` | `6eb0aa0725bd2a76f6cd373a4c6e6e2a06efe6a9` |
+| Base Wars Baseball Only v1.0.bps | `F1FA5323` | `7d9726332170d910d58046e91fc2b6a846d339b3` |
 
 Use Floating IPS, Rom Patcher JS or Beat. Start a new pennant; old pennant saves are not tested with the patches.
 
@@ -54,4 +64,4 @@ Use Floating IPS, Rom Patcher JS or Beat. Start a new pennant; old pennant saves
 - Simulated CPU games are a model calibrated on real CPU games: plausible, not replayed
 - Tested in Mesen 2 by script: simulated pennants, full CPU games, 2-player games and base battles, shop, rankings, save and continue; not yet played start to finish by hand
 
-Base Wars is (c) Konami / Ultra. Unofficial fan project, made by RetchERezzed with Claude. No ROMs are distributed.
+Cyber Stadium Series: Base Wars is (c) Konami / Ultra. Unofficial fan project, made by RetchERezzed with Claude. No ROMs are distributed.
