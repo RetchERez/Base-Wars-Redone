@@ -1,0 +1,10 @@
+# Whitelist: only these are published. No ROMs, patched ROMs, savestates or patches in git
+/*
+!/.gitignore
+!/README.md
+!/screenshots/
+*.nes
+*.sav
+*.state
+*.zip
+*.bps
