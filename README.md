@@ -1,6 +1,6 @@
-# Cyber Stadium Series: Base Wars Redone v1.0
+# Cyber Stadium Series: Base Wars Redone v1.1
 
-<p align="center"><img src="screenshots/v1.0/gameplay.gif" width="512"></p>
+<p align="center"><img src="screenshots/v1.1/gameplay.gif" width="512"></p>
 
 Cyber Stadium Series: Base Wars (NES, USA), balanced vanilla-plus by RetchERezzed. Same robot baseball, same challenge; fewer cheap tricks, clearer screens, fairer fights.
 
@@ -9,6 +9,9 @@ Two separate patches, apply one:
 - **Base Wars Baseball Only**: no fights; off-base runners are tagged out
 
 Download the zip from [Releases](../../releases): both BPS patches and README.txt. No ROM is included.
+
+## New in v1.1
+- Team select no longer shakes for a frame when you move between logos
 
 ## Both editions
 - Team Edit shows full position names (PITCH, CATCH, FIRST ... CENTER, RIGHT)
@@ -55,8 +58,8 @@ Apply ONE patch to `Cyber Stadium Series - Base Wars (USA).nes` (No-Intro, iNES 
 
 | Patch | Patched CRC32 | Patched SHA-1 |
 |---|---|---|
-| Base Wars Redone v1.0.bps | `00BB4DFB` | `6eb0aa0725bd2a76f6cd373a4c6e6e2a06efe6a9` |
-| Base Wars Baseball Only v1.0.bps | `F1FA5323` | `7d9726332170d910d58046e91fc2b6a846d339b3` |
+| Base Wars Redone v1.1.bps | `BB9CE97C` | `1beecd50b424f20b60700437686842d35999d113` |
+| Base Wars Baseball Only v1.1.bps | `4ADDF7A4` | `656a7535b14b87dea3554ac3e4bd6a884ea0780b` |
 
 Use Floating IPS, Rom Patcher JS or Beat. Start a new pennant; old pennant saves are not tested with the patches.
 
