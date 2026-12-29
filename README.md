@@ -68,3 +68,7 @@ Use Floating IPS, Rom Patcher JS or Beat. Start a new pennant; old pennant saves
 - Tested in Mesen 2 by script: simulated pennants, full CPU games, 2-player games and base battles, shop, rankings, save and continue; not yet played start to finish by hand
 
 Cyber Stadium Series: Base Wars is (c) Konami / Ultra. Unofficial fan project, made by RetchERezzed with Claude. No ROMs are distributed.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
